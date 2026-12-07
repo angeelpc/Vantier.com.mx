@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://vantier.com.mx/</loc>
-    <lastmod>2026-07-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://vantier.com.mx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vantier.com.mx/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vantier.com.mx/"/>
+  </url>
+  <url>
+    <loc>https://vantier.com.mx/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://vantier.com.mx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vantier.com.mx/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vantier.com.mx/"/>
+  </url>
+  <url>
+    <loc>https://vantier.com.mx/aviso-de-privacidad.html</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
